@@ -1,12 +1,9 @@
 ### Hey, I'm Elias 👋
 
+**Liuhaus** is my family name, Liu, with a nod to the Bauhaus. I studied industrial design and ended up writing software.
+
 I like figuring out where the time goes, whether it's a slow query or that tiny pause after you click a button.
 
-Most days I'm somewhere in the world of distributed systems, storage engines and developer tools. Other days I'm making something slightly unnecessary in a browser.
+Lately, I've helped [Vector load large configurations faster](https://github.com/vectordotdev/vector/pull/27648) and [AutoMQ delete large streams in batches](https://github.com/AutoMQ/automq/pull/3819).
 
-**A few things I've been tinkering with**
-
-- Making large configurations load faster in [Vector](https://github.com/vectordotdev/vector/pull/27648).
-- Tracking down a tricky stream deletion bug in [AutoMQ](https://github.com/AutoMQ/automq/pull/3819).
-
-[More of my pull requests ↗](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Aeliasyliu+sort%3Acreated-desc&type=pullrequests)
+[More of my pull requests ↗](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Aliuhaus+sort%3Acreated-desc&type=pullrequests)
