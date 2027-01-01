@@ -1,6 +1,6 @@
-### Hey, I'm Elias 👋
+### Hi, I'm Liuhaus 👋
 
-**Liuhaus** is my family name, Liu, with a nod to the Bauhaus. I studied industrial design and ended up writing software.
+Liu is my family name. The “haus” is a nod to the Bauhaus and my time studying industrial design.
 
 I like figuring out where the time goes, whether it's a slow query or that tiny pause after you click a button.
 
